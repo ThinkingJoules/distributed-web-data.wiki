@@ -3,7 +3,7 @@ I'm perhaps playing with semantics a bit. So let me explain.
 ## Context
 This would be for non-monetary VMs. Something closer to blockchain as a database. There is no 'wallet' as there is no exchange of tokens allowed.
 ## Tokenless
-Given the context, I would want the core protocol permissionless and accessible. Acquiring tokens to pay txn fees or use the network is **NOT** accessible enough for my use case.
+Given the context, I would want the core protocol permissionless and [accessible](https://github.com/ThinkingJoules/linked-data-thoughts/wiki/Permissionless-vs-Accessible). Acquiring tokens to pay txn fees or use the network is **NOT** accessible enough for my use case.
 ## Spam protection
 Use a PoW function and some protocol defined threshold to act as a transaction fee to aid in spam prevention/excessive state growth. Not sure on a PoW algo for this, if we want to allow phones to generate work (for txns) in a reasonable time (I think RandomX would work on phones too? Have to check).
 ## Validators and stake
